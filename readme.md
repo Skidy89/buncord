@@ -19,7 +19,7 @@ reused for another guy readme. but it works in this one too!
 3. Under **Bot → Privileged Gateway Intents**, enable **Message Content Intent**. The client requests this intent at login. The code also requests the Guilds, Guild Messages, and Guild Voice States intents.
 4. Invite the bot to your server with the `bot` and `applications.commands` OAuth2 scopes.
 
-[!WARNING]
+> [!WARNING]
 > This cli uses the [node_characterai](https://github.com/Skidy89/node_characterai-2.0) module
 > you can see how to get your [Token](https://github.com/Skidy89/node_characterai-2.0/tree/main#using-an-access-token) and [Web-next-Token](https://github.com/Skidy89/node_characterai-2.0/tree/main#getting-your-web-next-token) clicking here!
 
